@@ -2,7 +2,7 @@
 
 # I build the platforms other teams ship on
 
-I lead product engineering at Saint-Gobain, where my teams build the cloud platforms that other teams ship on. I began in infrastructure, moved into platforms at TUI and Farfetch, and wrote a book on explaining that work to a board. Now I am building ProdCaptain, which brings the same discipline to AI agents.
+I work in platform engineering and developer experience. I lead product engineering at Saint-Gobain, where my teams build the cloud platforms that other teams ship on. I began in infrastructure, moved into platforms at TUI and Farfetch, and wrote a book on explaining that work to a board. Now I am building ProdCaptain, which brings the same discipline to AI agents.
 
 ## ProdCaptain
 
