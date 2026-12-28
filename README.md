@@ -41,7 +41,7 @@ How to explain agile and DevOps work so that a board can see what it returns. [R
 ## Career
 
 **Global Head of Product Engineering, Saint-Gobain** · 2023 to now<br>
-Cloud platforms on AWS, Azure and Google Cloud that business units across the group build on, and the use of AI in how we engineer them.
+Cloud platforms on Azure and Google Cloud that business units across the group build on, and the use of AI in how we engineer them.
 
 **Senior Manager, Product and Platform Engineering, Farfetch** · 2021 to 2023<br>
 The shared platform behind the online stores of luxury brands, kept steady through Black Friday.
