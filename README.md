@@ -26,11 +26,13 @@ My product. It takes a project from the first user journey to a reviewed pull re
 
 I also joined the opening panel in London, **Platforms as Products**. [All my talks](https://github.com/lbardelli/talks)
 
-## Book
+## Books
 
 <a href="https://link.springer.com/book/10.1007/979-8-8688-2071-7"><img src="images/book.png" width="100%" alt="Bridging the Gap: Turning Agile and DevOps Initiatives into Board-Level Wins, by Leo Bardelli. Apress, 2026."></a>
 
 How to explain agile and DevOps work so that a board can see what it returns. [Read at Springer](https://link.springer.com/book/10.1007/979-8-8688-2071-7)
+
+**On the way:** *Product at Enterprise Scale: How Do We Treat Internal Platforms as Products?*
 
 ## Open source
 
