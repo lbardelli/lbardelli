@@ -21,8 +21,8 @@ My product. It takes a project from the first user journey to a reviewed pull re
 <a href="https://github.com/lbardelli/talks/tree/main/2026-developer-experience-pay"><img src="images/developer-experience-pay.png" width="400" alt="Making the Developer Experience Pay, London, October 2026"></a>
 <a href="https://github.com/lbardelli/talks/tree/main/2025-serving-our-own"><img src="images/serving-our-own.png" width="400" alt="Serving Our Own, ProductWorld, Opatija, May 2025"></a>
 
-- **[Making the Developer Experience Pay.](https://github.com/lbardelli/talks/tree/main/2026-developer-experience-pay)** Turning engineering effort into value the business will fund. London, October 2026.
-- **[Serving Our Own.](https://github.com/lbardelli/talks/tree/main/2025-serving-our-own)** How one product team serves the business units of a company of 190,000 people. Opatija, May 2025.
+- **[Making the Developer Experience Pay.](https://github.com/lbardelli/talks/tree/main/2026-developer-experience-pay)** Turning engineering effort into value the business will fund. London, October 2026. [Slides](https://github.com/lbardelli/talks/blob/main/2026-developer-experience-pay/slides.pdf)
+- **[Serving Our Own.](https://github.com/lbardelli/talks/tree/main/2025-serving-our-own)** How one product team serves the business units of a company of 190,000 people. Opatija, May 2025. [Slides](https://github.com/lbardelli/talks/blob/main/2025-serving-our-own/slides.pdf)
 
 I also joined the opening panel in London, **Platforms as Products**. [All my talks](https://github.com/lbardelli/talks)
 
