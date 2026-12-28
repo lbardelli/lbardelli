@@ -36,7 +36,7 @@ How to explain agile and DevOps work so that a board can see what it returns. [R
 
 ## Open source
 
-**[agent-runner](https://github.com/lbardelli/agent-runner-upstream)** puts coding agents inside a fixed loop of plan, build, check and review. Written in Go.
+**[agent-runner](https://github.com/lbardelli/agent-runner-upstream)** is my fork of the [Codagent-AI project](https://github.com/Codagent-AI/agent-runner) that puts coding agents inside a fixed workflow. Written in Go.
 
 ## Career
 
